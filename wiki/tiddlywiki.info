@@ -1,0 +1,11 @@
+{
+  "description": "TW + Tailwind + Vercel",
+  "plugins": [
+    "tiddlywiki/markdown",
+    "tiddlywiki/katex",
+    "tiddlywiki/highlight",
+    "tiddlywiki/codemirror",
+    "tiddlywiki/tour"
+  ],
+  "themes": [ "tiddlywiki/vanilla", "tiddlywiki/snowwhite" ]
+}

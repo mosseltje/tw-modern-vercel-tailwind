@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom classes */
+.prose-tw { @apply max-w-none leading-relaxed; }
